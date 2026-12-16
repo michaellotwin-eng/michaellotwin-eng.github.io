@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Can copper density predict polishing damage? · Michael Lotwin</title>
-<meta name="description" content="After copper fills the wiring channels on a chip, polishing removes the excess metal. If the copper wears away faster than the surrounding material, it leaves a recess called dishing. Can the fraction of the surface covered by copper predict how deep that recess will be?">
+<title>Line Geometry in Copper CMP · Michael Lotwin</title>
+<meta name="description" content="Chemical mechanical planarization (CMP) removes excess copper from a wafer. Polishing can leave copper lines recessed below the surrounding oxide, a defect called dishing. This study compares dishing and oxide loss in two layouts with equal copper coverage and different line spacing.">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -22,15 +22,15 @@
 <main class="wrap case" id="main">
 <a class="back" href="index.html#work">← Selected projects</a>
 <span class="tag">Copper CMP · Digitized measurements</span>
-<h1>Can copper density predict polishing damage?</h1>
-<p class="intro">Two line arrays each exposed 50% copper. At the larger pitch, normalized copper dishing rose by 0.81 while normalized oxide erosion fell by 0.98.</p>
+<h1>Line Geometry in Copper CMP</h1>
+<p class="intro">Chemical mechanical planarization (CMP) removes excess copper from a wafer. Polishing can leave copper lines recessed below the surrounding oxide, a defect called dishing. This study compares dishing and oxide loss in two layouts with equal copper coverage and different line spacing.</p>
 <div class="detail">
 <div>
 <h2>Key finding</h2><p>Two line arrays each exposed 50% copper. At the larger pitch, normalized copper dishing rose by 0.81 while normalized oxide erosion fell by 0.98.</p>
 <h2>Contribution</h2><p>Paired layouts with equal copper fractions from one published polishing study. Compared copper and oxide measurements separately to test whether equal density predicted similar surface topography.</p>
-<h2>How it was tested</h2><p>The two arrays had 20 and 1,000 µm pitches, equal line and space widths, and the same nominal single-step recipe. Each marker represents nine dies at a site. The estimated worst-case reading uncertainty is ±0.04 per difference.</p>
-<h2>What changed</h2><p>Both changes exceeded the reading bound. A density-only rule gives identical predictions for these two layouts, even though the copper recess and surrounding oxide loss changed in opposite directions.</p>
-<h2>Limit</h2><p>Line width and oxide spacing changed together. The comparison cannot isolate pitch as the cause, estimate an average effect across layouts or recover material loss in nanometers.</p>
+<h2>Methods</h2><p>The two arrays had 20 and 1,000 µm pitches, equal line and space widths, and the same nominal single-step recipe. Each marker represents nine dies at a site. The estimated worst-case reading uncertainty is ±0.04 per difference.</p>
+<h2>Effect of line spacing</h2><p>Both changes exceeded the reading bound. A density-only rule gives identical predictions for these two layouts, even though the copper recess and surrounding oxide loss changed in opposite directions.</p>
+<h2>Limitations</h2><p>Line width and oxide spacing changed together. The comparison cannot isolate pitch as the cause, estimate an average effect across layouts or recover material loss in nanometers.</p>
 </div>
 <figure><img src="assets/polish.svg" alt="Dishing rises from 0.19 to 1.00 at the larger pitch. Erosion falls from 1.00 to 0.02. The measures are normalized separately."><figcaption>Digitized from Park et al., Figures 5 and 6. Pitch is the distance between repeating lines. Each response uses its own plot maximum. The whiskers show approximately ±0.02 reading uncertainty per point.</figcaption></figure>
 </div>
