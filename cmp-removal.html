@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- CMP Removal Rate Prediction study. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CMP Removal Rate Prediction · Michael Lotwin</title>
+<meta name="description" content="Chemical mechanical planarization (CMP) polishes a wafer to produce a flat surface for the next fabrication steps. The material removal rate is typically confirmed through thickness measurements. This study tests whether signals already recorded by the polishing tool can estimate the rate before those measurements are available.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img alt="" width="36" height="36" src="assets/mark.svg">Michael Lotwin</a>
+<nav aria-label="Main">
+<a href="index.html#about">About</a>
+<a href="index.html#work" class="">Projects</a>
+<a href="publications.html" class="">Publications</a>
+<a href="https://github.com/michaellotwin-eng" class="">GitHub <span aria-hidden="true">↗</span></a>
+<a href="michael-lotwin-resume.pdf" class="resume">Résumé <span aria-hidden="true">↓</span></a>
+</nav></div></header>
+<main class="wrap case" id="main">
+<a class="back" href="index.html#work">← Selected projects</a>
+<span class="tag">Chemical mechanical planarization</span>
+<h1>CMP Removal Rate Prediction</h1>
+<p class="intro">Chemical mechanical planarization (CMP) polishes a wafer to produce a flat surface for the next fabrication steps. The material removal rate is typically confirmed through thickness measurements. This study tests whether signals already recorded by the polishing tool can estimate the rate before those measurements are available.</p>
+<div class="detail">
+<div>
+<h2>Key finding</h2>
+<p>On 303 later wafer-stage runs, the tool-signal model had a mean absolute error of 19.28 in the published rate units. The stage-median benchmark had an error of 33.43.</p>
+<h2>Contribution</h2>
+<p>Reconstructed active polishing intervals from tool traces and derived summaries of pressure, rotation, slurry flow and polishing duration. Evaluated errors on later wafers held out of model selection.</p>
+<h2>Methods</h2>
+<p>Estimated removal rate from the median of the nine most similar earlier runs in the same polishing stage. One extreme observed rate accounted for 71.5% of the model’s total absolute error. The model retained its advantage when each of the 255 test wafers was omitted in turn.</p>
+<h2>Limitations</h2>
+<p>The retrospective test represents one released dataset. Testing on another tool or recipe would be needed to establish transfer.</p>
+</div>
+<figure>
+<img src="assets/cmp-removal-results.png" alt="Mean absolute error on 303 later wafer-stage runs was 33.43 for the stage-median benchmark and 19.28 for the tool-signal model.">
+<figcaption>Both methods were evaluated on the same 303 wafer-stage runs. The vertical axis uses the removal-rate units provided with the dataset.</figcaption>
+</figure>
+</div>
+<div class="links">
+<a href="https://github.com/michaellotwin-eng/cmp-removal-rate/blob/main/CMP-White-Paper.pdf">Read the report ↗</a>
+<a href="https://github.com/michaellotwin-eng/cmp-removal-rate/blob/main/results/model-scores.csv">Model scores ↗</a>
+<a href="https://github.com/michaellotwin-eng/cmp-removal-rate">Repository ↗</a>
+</div>
+<p class="source-note">Data source: <a href="https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf">PHM Society’s 2016 Data Challenge</a>.</p>
+</main>
+<footer><div class="wrap"><a href="#main">Back to top ↑</a></div></footer>
+</body></html>

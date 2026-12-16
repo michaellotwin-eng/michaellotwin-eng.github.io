@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- Selective InP Growth study. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selective InP Growth · Michael Lotwin</title>
+<meta name="description" content="In selective epitaxy, a mask limits growth to exposed regions of a wafer. Precursors can diffuse from above the mask toward an opening, changing the growth rate near its edges. This study evaluates whether a diffusion model calibrated at one mask width predicts indium phosphide (InP) thickness at another.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img alt="" width="36" height="36" src="assets/mark.svg">Michael Lotwin</a>
+<nav aria-label="Main">
+<a href="index.html#about">About</a>
+<a href="index.html#work" class="">Projects</a>
+<a href="publications.html" class="">Publications</a>
+<a href="https://github.com/michaellotwin-eng" class="">GitHub <span aria-hidden="true">↗</span></a>
+<a href="michael-lotwin-resume.pdf" class="resume">Résumé <span aria-hidden="true">↓</span></a>
+</nav></div></header>
+<main class="wrap case" id="main">
+<a class="back" href="index.html#work">← Selected projects</a>
+<span class="tag">Selective epitaxy · Diffusion modeling</span>
+<h1>Selective InP Growth</h1>
+<p class="intro">In selective epitaxy, a mask limits growth to exposed regions of a wafer. Precursors can diffuse from above the mask toward an opening, changing the growth rate near its edges. This study evaluates whether a diffusion model calibrated at one mask width predicts indium phosphide (InP) thickness at another.</p>
+<div class="detail">
+<div>
+<h2>Key finding</h2>
+<p>At the held-out mask width, the predicted mean thickness was 1,343 nm and the measured mean was 1,361 nm. The model underestimated the rise from the center to the right edge by 119 nm.</p>
+<h2>Contribution</h2>
+<p>Digitized published optical thickness profiles and fitted a diffusion model with one effective transport parameter. Compared the average thickness and the local profile across the growth window.</p>
+<h2>Methods</h2>
+<p>Calibrated the model on 80 µm oxide stripes and tested it on 120 µm stripes at the same growth conditions. Averaged predictions over the same spatial bands used to summarize the optical measurements.</p>
+<h2>Limitations</h2>
+<p>The comparison uses one held-out profile. Optical resolution and uncertainty in the scan position constrain how precisely the edge shape can be measured.</p>
+</div>
+<figure>
+<img src="assets/inp-growth-results.png" alt="At the held-out mask width, the measured and predicted InP thickness profiles are similar over most of the opening. The measured right-edge thickness rises above the prediction.">
+<figcaption>Each point represents a 4 µm band across the opening at the held-out 120 µm mask width. Curves join the nine band summaries.</figcaption>
+</figure>
+</div>
+<div class="links">
+<a href="https://github.com/michaellotwin-eng/selective-inp-movpe-flatness/blob/main/recommendation.pdf">Read the report ↗</a>
+<a href="https://github.com/michaellotwin-eng/selective-inp-movpe-flatness/blob/main/results/bands.csv">Thickness profiles ↗</a>
+<a href="https://github.com/michaellotwin-eng/selective-inp-movpe-flatness">Repository ↗</a>
+</div>
+<p class="source-note">Data source: <a href="https://doi.org/10.1016/j.jcrysgro.2008.07.095">Dupuis et al., Journal of Crystal Growth (2008), Figure 2b</a>.</p>
+</main>
+<footer><div class="wrap"><a href="#main">Back to top ↑</a></div></footer>
+</body></html>
