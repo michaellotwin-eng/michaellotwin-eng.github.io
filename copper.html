@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can copper density predict polishing damage? · Michael Lotwin</title>
+<meta name="description" content="Two line arrays each exposed 50% copper. At the larger pitch, normalized copper dishing rose by 0.81 while normalized oxide erosion fell by 0.98.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img alt="" width="36" height="36" src="assets/mark.svg">Michael Lotwin</a>
+<nav aria-label="Main">
+<a href="index.html#about">About</a>
+<a href="index.html#work" class="">Projects</a>
+<a href="publications.html" class="">Publications</a>
+<a href="https://github.com/michaellotwin-eng" class="">GitHub <span aria-hidden="true">↗</span></a>
+<a href="michael-lotwin-resume.pdf" class="resume">Résumé <span aria-hidden="true">↓</span></a>
+</nav></div></header>
+<main class="wrap case" id="main">
+<a class="back" href="index.html#work">← Selected projects</a>
+<span class="tag">Copper CMP · Digitized measurements</span>
+<h1>Can copper density predict polishing damage?</h1>
+<p class="intro">Two line arrays each exposed 50% copper. At the larger pitch, normalized copper dishing rose by 0.81 while normalized oxide erosion fell by 0.98.</p>
+<div class="detail">
+<div>
+<h2>Contribution</h2><p>Paired layouts with equal copper fractions from one published polishing study. Compared copper and oxide measurements separately to test whether equal density predicted similar surface topography.</p>
+<h2>How it was tested</h2><p>The two arrays had 20 and 1,000 µm pitches, equal line and space widths, and the same nominal single-step recipe. Each marker represents nine dies at a site. The estimated worst-case reading uncertainty is ±0.04 per difference.</p>
+<h2>What changed</h2><p>Both changes exceeded the reading bound. A density-only rule gives identical predictions for these two layouts, even though the copper recess and surrounding oxide loss changed in opposite directions.</p>
+<h2>Limit</h2><p>Line width and oxide spacing changed together. The comparison cannot isolate pitch as the cause, estimate an average effect across layouts or recover material loss in nanometers.</p>
+</div>
+<figure><img src="assets/polish.svg" alt="Dishing rises from 0.19 to 1.00 at the larger pitch. Erosion falls from 1.00 to 0.02. The measures are normalized separately."><figcaption>Digitized from Park et al., Figures 5 and 6. Pitch is the distance between repeating lines. Each response uses its own plot maximum. The whiskers show approximately ±0.02 reading uncertainty per point.</figcaption></figure>
+</div>
+<div class="links">
+<a href="https://github.com/michaellotwin-eng/copper-damascene-cmp/blob/main/study.py">Python analysis ↗</a>
+<a href="https://github.com/michaellotwin-eng/copper-damascene-cmp/blob/main/digitized.csv">Data table ↗</a>
+<a href="https://github.com/michaellotwin-eng/copper-damascene-cmp">Repository ↗</a></div>
+<p class="note">Source: Park et al., <cite>Pattern and Process Dependencies in Copper Damascene Chemical Mechanical Polishing Processes</cite>, VMIC (1998). The original authors performed the measurements. Independent study directed by Michael Lotwin with AI assistance in coding, analysis and writing.</p>
+</main>
+<footer><div class="wrap"><a href="#main">Back to top ↑</a></div></footer>
+</body></html>

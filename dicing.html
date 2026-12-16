@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When does wafer chipping settle down? · Michael Lotwin</title>
+<meta name="description" content="In a published 100 µm GaAs wafer test, mean backside chipping at startup was 13.0 µm with a conventional blade and 6.5 µm with a surface-treated blade.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img alt="" width="36" height="36" src="assets/mark.svg">Michael Lotwin</a>
+<nav aria-label="Main">
+<a href="index.html#about">About</a>
+<a href="index.html#work" class="">Projects</a>
+<a href="publications.html" class="">Publications</a>
+<a href="https://github.com/michaellotwin-eng" class="">GitHub <span aria-hidden="true">↗</span></a>
+<a href="michael-lotwin-resume.pdf" class="resume">Résumé <span aria-hidden="true">↓</span></a>
+</nav></div></header>
+<main class="wrap case" id="main">
+<a class="back" href="index.html#work">← Selected projects</a>
+<span class="tag">GaAs dicing · Digitized measurements</span>
+<h1>When does wafer chipping settle down?</h1>
+<p class="intro">In a published 100 µm GaAs wafer test, mean backside chipping at startup was 13.0 µm with a conventional blade and 6.5 µm with a surface-treated blade.</p>
+<div class="detail">
+<div>
+<h2>Contribution</h2><p>Digitized the published cutting sequence. Compared blade performance at startup and near the end of the sequence. Tested whether a short run of acceptable readings could mask later chipping.</p>
+<h2>How it was tested</h2><p>The comparison uses 30 ordered positions per blade. Repeating the calculation with three, six and nine readings per window checks how much the conclusion depends on the window size.</p>
+<h2>What changed</h2><p>The gap between blade means narrowed from 6.5 µm at startup to 2.0 µm at the end. The conventional blade met an illustrative three-reading limit of 10 µm by position 9, then exceeded it at position 26.</p>
+<h2>Limit</h2><p>The source gives neither elapsed time nor cut distance. These readings cannot set a production pre-cut duration or establish repeatability across blades.</p>
+</div>
+<figure><img src="assets/chipping.svg" alt="The conventional blade starts at 19 µm and returns to 12 µm at position 26. The treated blade remains at or below 8 µm throughout."><figcaption>Backside chipping digitized from DISCO, Figure 2. Circles mark the conventional blade and squares the treated blade. Shading identifies the first and last six positions. The obscured conventional reading at position 21 is inferred.</figcaption></figure>
+</div>
+<div class="links">
+<a href="https://github.com/michaellotwin-eng/GaAs-dicing-and-startup-chipping-project/blob/main/reproduce.ipynb">Analysis notebook ↗</a>
+<a href="https://github.com/michaellotwin-eng/GaAs-dicing-and-startup-chipping-project/blob/main/data/backside-trend.csv">Data table ↗</a>
+<a href="https://github.com/michaellotwin-eng/GaAs-dicing-and-startup-chipping-project">Repository ↗</a></div>
+<p class="note">Source: DISCO, <cite>GaAs Wafer Dicing Technologies</cite>, TR25-02 (2026), p. 2. DISCO conducted the experiment. Independent study directed by Michael Lotwin with AI assistance in coding, analysis and writing.</p>
+</main>
+<footer><div class="wrap"><a href="#main">Back to top ↑</a></div></footer>
+</body></html>

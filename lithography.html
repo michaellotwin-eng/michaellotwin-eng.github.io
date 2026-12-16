@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a more stable mask still print a bridge? · Michael Lotwin</title>
+<meta name="description" content="In four simulated layouts, a mask objective that penalized variation reduced the variation band by 7.6% in total. It also produced a bridge on one layout where the nominal mask kept two features separate.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img alt="" width="36" height="36" src="assets/mark.svg">Michael Lotwin</a>
+<nav aria-label="Main">
+<a href="index.html#about">About</a>
+<a href="index.html#work" class="">Projects</a>
+<a href="publications.html" class="">Publications</a>
+<a href="https://github.com/michaellotwin-eng" class="">GitHub <span aria-hidden="true">↗</span></a>
+<a href="michael-lotwin-resume.pdf" class="resume">Résumé <span aria-hidden="true">↓</span></a>
+</nav></div></header>
+<main class="wrap case" id="main">
+<a class="back" href="index.html#work">← Selected projects</a>
+<span class="tag">Inverse lithography · Simulation</span>
+<h1>Can a more stable mask still print a bridge?</h1>
+<p class="intro">In four simulated layouts, a mask objective that penalized variation reduced the variation band by 7.6% in total. It also produced a bridge on one layout where the nominal mask kept two features separate.</p>
+<div class="detail">
+<div>
+<h2>Contribution</h2><p>Compared three mask designs in OpenILT. Used the original layout as a control and tested two optimization strategies, one targeting nominal print fidelity and one also penalizing variation across simulated conditions.</p>
+<h2>How it was tested</h2><p>Both optimizers used the same initialization, 512 × 512 grid, 36 updates and binary threshold. Three combinations of optical bank and amplitude multiplier were reserved for testing. Clip 1 was also used for development.</p>
+<h2>What changed</h2><p>On clip 3 at the withheld D102 setting, the variation mask joined two features across a 51-pixel target gap in six consecutive rows. The nominal mask preserved the gap. A smaller variation band alone can reward a consistently wrong print.</p>
+<h2>Limit</h2><p>The held-out settings reuse the same two optical banks and simulator. These results cannot establish fabrication yield or performance over a continuous focus and exposure range.</p>
+</div>
+<figure><img src="assets/print.svg" alt="Variation optimization cuts the band from 229,360 to 211,979 pixels. Held-out edge violations rise from 172 to 183."><figcaption>OpenILT simulation totals. The top panel counts pixels that differ between two prescribed prints. The bottom counts failed edge probes across three withheld combinations per clip. The two panels have separate scales.</figcaption></figure>
+</div>
+<div class="links">
+<a href="https://github.com/michaellotwin-eng/openilt-process-variation/blob/main/study.py">Python analysis ↗</a>
+<a href="https://github.com/michaellotwin-eng/openilt-process-variation/blob/main/results/per-clip.csv">Data table ↗</a>
+<a href="https://github.com/michaellotwin-eng/openilt-process-variation">Repository ↗</a></div>
+<p class="note">Source: OpenILT and the ICCAD 2013 M1 benchmark. The repository includes the individual print and connectivity checks. Independent study directed by Michael Lotwin with AI assistance in coding, analysis and writing.</p>
+</main>
+<footer><div class="wrap"><a href="#main">Back to top ↑</a></div></footer>
+</body></html>
