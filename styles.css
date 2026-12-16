@@ -1,3 +1,4 @@
+/* Shared portfolio typography and responsive layout. */
 /* Michael Lotwin · native type, no external requests */
 :root{--navy:#122e40;--sea:#076a65;--paper:#f9faf7;--muted:#455f69;--line:#cbd7d7;--rust:#a14b23;--type:Calibri,Candara,'Segoe UI',Arial,sans-serif}
 *{box-sizing:border-box}
