@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 12-Probe Wafer Challenge · Michael Lotwin</title>
+<meta name="description" content="A retrospective study comparing three ways to test 12 of 710 dies before requesting a full wafer scan.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="index.html"><img alt="" width="36" height="36" src="assets/mark.svg">Michael Lotwin</a>
+<nav aria-label="Main">
+<a href="index.html#about">About</a>
+<a href="index.html#work" class="">Projects</a>
+<a href="publications.html" class="">Publications</a>
+<a href="https://github.com/michaellotwin-eng" class="">GitHub <span aria-hidden="true">↗</span></a>
+<a href="michael-lotwin-resume.pdf" class="resume">Résumé <span aria-hidden="true">↓</span></a>
+</nav></div></header>
+<main class="wrap case" id="main">
+<a class="back" href="index.html#work">← Selected projects</a>
+<span class="tag">Wafer testing · WM-811K</span>
+<h1>The 12-Probe Wafer Challenge</h1>
+<p class="intro">A wafer holds hundreds of individual chips, called dies. An electrical probe can test one die at a time. If one of the first six tests fails, should the next six probes check nearby chips or keep covering the rest of the wafer?</p>
+<div class="detail">
+<div>
+<h2>Contribution</h2><p>Compared three ways to test 12 of 710 dies before deciding whether to scan the whole wafer. Replayed 10,112 wafer maps from 823 held-out manufacturing lots. Kept identical maps and wafers from the same lot out of different splits.</p>
+<h2>How it was tested</h2><p>The fixed pattern tested the center and two rings. A second plan chose sites at random across 12 sectors. The adaptive plan started with the same six sites as the randomized plan, then moved up to three probes toward failures.</p>
+<h2>What counted as a miss?</h2><p>The study flagged a wafer as bad if at least 71 of its 710 dies failed. Releasing one of those wafers counted as a miss. Scanning a wafer below that threshold counted as an unnecessary scan. Only the evaluator could see the full map.</p>
+</div>
+<div>
+<figure><img src="assets/probe-results.svg" alt="At 10% unnecessary scans, the fixed pattern missed 7.03% of bad wafers. Both randomized plans missed 11.81%."><figcaption>All three plans had the same 12-test budget. At a matched 10% unnecessary-scan rate, adaptive sampling missed 4.79 percentage points more than fixed rings. The 95% interval from resampling lots was 4.21 to 5.40 points.</figcaption></figure>
+<h2>Why the two plans tied</h2><p>One failed test already triggered a full scan. If the first six tests passed, the adaptive plan kept every scheduled site. If one failed, the decision was already made.</p>
+<h2>Would that hold elsewhere?</h2><p>The center site failed on 61.9% of bad wafers on this grid. When the study threshold rose to 20%, local follow-up helped relative to random coverage, but its advantage over fixed rings remained uncertain. These thresholds describe a historical replay and do not set production limits.</p>
+</div></div>
+<div class="links">
+<a href="https://github.com/michaellotwin-eng/12-probe-wafer-challenge/blob/main/The-12-Probe-Wafer-Challenge.pdf">Read the paper ↗</a>
+<a href="https://github.com/michaellotwin-eng/12-probe-wafer-challenge/blob/main/replays.png">Probe-by-probe examples ↗</a>
+<a href="https://github.com/michaellotwin-eng/12-probe-wafer-challenge">GitHub repository ↗</a>
+</div>
+<p class="source-note">Based on the <a href="https://ieeexplore.ieee.org/document/6932449/">WM-811K wafer maps described by Wu, Jang and Chen</a> (2015). Independent analysis with AI assistance in coding and writing.</p>
+</main>
+<footer><div class="wrap"><a href="#main">Back to top ↑</a></div></footer>
+</body></html>

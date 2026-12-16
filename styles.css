@@ -106,3 +106,8 @@ footer{margin-top:30px}.links{gap:12px 16px}
 @media(max-width:950px){#about{gap:4%}#about p{font-size:17px}}
 @media(max-width:730px){#about{display:block;padding:24px 0 30px}#about img{margin:22px auto 0;max-width:380px}#about p{margin-top:12px;line-height:1.45}#work{margin-bottom:28px}}
 @media(max-width:360px){nav a span{display:none}}
+
+@media(min-width:1100px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card .body{padding:16px}.card h3{font-size:20px}}
+@media(min-width:731px) and (max-width:1099px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.source-note{margin-top:18px;font-size:15px;color:var(--muted)}
+@media print{body{font-family:Calibri,Candara,'Segoe UI',Arial,sans-serif}}

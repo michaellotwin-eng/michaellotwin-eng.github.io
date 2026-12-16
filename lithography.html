@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Can a more stable mask still print a bridge? · Michael Lotwin</title>
-<meta name="description" content="In four simulated layouts, a mask objective that penalized variation reduced the variation band by 7.6% in total. It also produced a bridge on one layout where the nominal mask kept two features separate.">
+<meta name="description" content="A lithography mask guides light to print tiny patterns on a wafer. If two features that should stay separate touch, they form a bridge. Can a mask print more consistently across changing conditions and still introduce that error?">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -26,6 +26,7 @@
 <p class="intro">In four simulated layouts, a mask objective that penalized variation reduced the variation band by 7.6% in total. It also produced a bridge on one layout where the nominal mask kept two features separate.</p>
 <div class="detail">
 <div>
+<h2>Key finding</h2><p>In four simulated layouts, a mask objective that penalized variation reduced the variation band by 7.6% in total. It also produced a bridge on one layout where the nominal mask kept two features separate.</p>
 <h2>Contribution</h2><p>Compared three mask designs in OpenILT. Used the original layout as a control and tested two optimization strategies, one targeting nominal print fidelity and one also penalizing variation across simulated conditions.</p>
 <h2>How it was tested</h2><p>Both optimizers used the same initialization, 512 × 512 grid, 36 updates and binary threshold. Three combinations of optical bank and amplitude multiplier were reserved for testing. Clip 1 was also used for development.</p>
 <h2>What changed</h2><p>On clip 3 at the withheld D102 setting, the variation mask joined two features across a 51-pixel target gap in six consecutive rows. The nominal mask preserved the gap. A smaller variation band alone can reward a consistently wrong print.</p>
